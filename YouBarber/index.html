@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouBarber · Reserva tu barbería</title>
+    <link href="bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<!--NAV (común a todas las páginas)-->
+<header>
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark" aria-label="Navegación principal">
+    <div class="container">
+    <a class="navbar-brand fuente-titulos fw-bold d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-scissors fs-4" aria-hidden="true"></i>
+        <span>YouBarber</span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+            aria-expanded="false" aria-label="Abrir menú">
+        <i class="bi bi-list fs-2 text-white" aria-hidden="true"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav fw-semibold ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#descubre">Descubre</a></li>
+        <li class="nav-item"><a class="nav-link" href="tusReservas.html">Tus reservas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Conócenos</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-outline-light" href="#">
+            <i class="bi bi-person me-1" aria-hidden="true"></i>Iniciar sesión
+            </a>
+        </li>
+        </ul>
+    </div>
+    </div>
+</nav>
+</header>
+
+<!--CONTENIDO DE LA PÁGINA-->
+<main class="flex-grow-1">
+<h1 class="visually-hidden">YouBarber, reservas en barberías</h1>
+
+<!--CARRUSEL-->
+<section id="carruselInicio" class="carousel slide carousel-principal" data-bs-ride="carousel" aria-label="Qué es YouBarber">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Diapositiva 1"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="1" aria-label="Diapositiva 2"></button>
+        <button type="button" data-bs-target="#carruselInicio" data-bs-slide-to="2" aria-label="Diapositiva 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img class="d-block w-100 h-100 object-fit-cover" src="img/slide1.png" alt="Barbero cortándole el pelo a un cliente">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50" aria-hidden="true"></div>
+
+            <div class="carousel-caption start-0 end-0 pb-5 text-center text-lg-start">
+                <div class="container px-lg-5">
+                    <h2 class="h1">Tu próximo <span class="text-warning">corte</span>, a un clic</h2>
+                    <p class="fs-5 fw-semibold">YouBarber conecta barberías y clientes para que reservar cita sea rápido y sin llamadas.</p>
+                    <a class="btn btn-primary" href="#">Conoce YouBarber</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img class="d-block w-100 h-100 object-fit-cover" src="img/slide2.png" alt="Interior de una barbería clásica">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50" aria-hidden="true"></div>
+
+            <div class="carousel-caption start-0 end-0 pb-5 text-center text-lg-start">
+                <div class="container px-lg-5">
+                    <h2 class="h1">Descubre las mejores <span class="text-warning">barberías</span></h2>
+                    <p class="fs-5 fw-semibold">Compara servicios, precios y valoraciones, y reserva el hueco que mejor te encaje.</p>
+                    <a class="btn btn-primary" href="#descubre">Descubrir barberías</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-item">
+            <img class="d-block w-100 h-100 object-fit-cover" src="img/slide3.png" alt="Herramientas de barbero sobre una mesa">
+            <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50" aria-hidden="true"></div>
+
+            <div class="carousel-caption start-0 end-0 pb-5 text-center text-lg-start">
+                <div class="container px-lg-5">
+                    <h2 class="h1">Date a <span class="text-warning">conocer</span> en tu ciudad</h2>
+                    <p class="fs-5 fw-semibold">Registra tu barbería, gestiona tu agenda y llena los huecos libres.</p>
+                    <a class="btn btn-primary" href="#">Registrar mi barbería</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carruselInicio" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carruselInicio" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+</section>
+
+<!--BUSCADOR-->
+<section id="descubre" class="bg-white border-bottom py-4" aria-label="Buscar barberías">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Descubre barberías</li>
+            </ol>
+        </nav>
+
+        <h2 class="mb-4">Encuentra tu barbería</h2>
+
+        <form action="#" class="row g-3 align-items-end">
+            <div class="col-12 col-lg-4">
+                <label for="buscar" class="form-label fw-semibold">Buscar</label>
+                <div class="input-group">
+                    <span class="input-group-text"><i class="bi bi-search" aria-hidden="true"></i></span>
+                    <input type="search" class="form-control" id="buscar" placeholder="Nombre de la barbería o barrio">
+                </div>
+            </div>
+            <div class="col-6 col-lg-2">
+                <label for="ciudad" class="form-label fw-semibold">Ciudad</label>
+                <select class="form-select" id="ciudad">
+                    <option selected>Todas</option>
+                    <option>Valencia</option>
+                    <option>Alicante</option>
+                    <option>Elche</option>
+                    <option>Elda</option>
+                </select>
+            </div>
+            <div class="col-6 col-lg-2">
+                <label for="servicio" class="form-label fw-semibold">Servicio</label>
+                <select class="form-select" id="servicio">
+                    <option selected>Todos</option>
+                    <option>Corte</option>
+                    <option>Barba</option>
+                    <option>Corte y barba</option>
+                    <option>Afeitado clásico</option>
+                </select>
+            </div>
+            <div class="col-6 col-lg-2">
+                <label for="orden" class="form-label fw-semibold">Ordenar por</label>
+                <select class="form-select" id="orden">
+                    <option selected>Mejor valoradas</option>
+                    <option>Precio más bajo</option>
+                    <option>Más cercanas</option>
+                </select>
+            </div>
+            <div class="col-6 col-lg-2 d-grid">
+                <button type="button" class="btn btn-primary">Buscar</button>
+            </div>
+            <div class="col-12 d-flex flex-wrap gap-4">
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="abierto">
+                    <label class="form-check-label" for="abierto">Abiertas ahora</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="hoy">
+                    <label class="form-check-label" for="hoy">Con hueco hoy</label>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>
+
+<!--TARJETAS DE BARBERÍAS-->
+<section class="container py-5" aria-labelledby="titulo-resultados">
+    <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-end mb-4 gap-1">
+        <h2 id="titulo-resultados" class="mb-0">Barberías disponibles</h2>
+        <p class="mb-0">Mostrando 6 de 48 barberías</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+            <div class="col">
+                <article class="card h-100">
+                    <div class="ratio ratio-16x9">
+                        <img src="img/image.png" class="card-img-top object-fit-cover" alt="Interior de La Navaja Dorada">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h3 class="card-title h5 mb-0">La Navaja Dorada</h3>
+                            <span class="fw-semibold text-nowrap"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4,8</span>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Valencia, C/ Colón 12</p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge text-bg-light">Corte</span>
+                            <span class="badge text-bg-light">Barba</span>
+                            <span class="badge text-bg-light">Afeitado clásico</span>
+                        </div>
+                        <p class="fw-semibold mb-0">Desde 12 €</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+                        <a href="barberia.html" class="btn btn-outline-primary flex-fill">Ver barbería</a>
+                        <a href="reserva.html" class="btn btn-primary flex-fill">Reservar</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col">
+                <article class="card h-100">
+                    <div class="ratio ratio-16x9">
+                        <img src="img/image.png" class="card-img-top object-fit-cover" alt="Sillones de Barbería Carbón">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h3 class="card-title h5 mb-0">Barbería Carbón</h3>
+                            <span class="fw-semibold text-nowrap"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4,6</span>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Alicante, Av. Maisonnave 8</p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge text-bg-light">Corte</span>
+                            <span class="badge text-bg-light">Fade</span>
+                        </div>
+                        <p class="fw-semibold mb-0">Desde 10 €</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+                        <a href="barberia.html" class="btn btn-outline-primary flex-fill">Ver barbería</a>
+                        <a href="reserva.html" class="btn btn-primary flex-fill">Reservar</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col">
+                <article class="card h-100">
+                    <div class="ratio ratio-16x9">
+                        <img src="img/image.png" class="card-img-top object-fit-cover" alt="Fachada de El Ancla">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h3 class="card-title h5 mb-0">El Ancla</h3>
+                            <span class="fw-semibold text-nowrap"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4,5</span>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Elche, C/ Mayor 31</p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge text-bg-light">Corte y barba</span>
+                            <span class="badge text-bg-light">Tinte</span>
+                        </div>
+                        <p class="fw-semibold mb-0">Desde 14 €</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+                        <a href="barberia.html" class="btn btn-outline-primary flex-fill">Ver barbería</a>
+                        <a href="reserva.html" class="btn btn-primary flex-fill">Reservar</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col">
+                <article class="card h-100">
+                    <div class="ratio ratio-16x9">
+                        <img src="img/image.png" class="card-img-top object-fit-cover" alt="Barbero trabajando en Marfil y Tijera">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h3 class="card-title h5 mb-0">Marfil y Tijera</h3>
+                            <span class="fw-semibold text-nowrap"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4,9</span>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Valencia, C/ Xàtiva 5</p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge text-bg-light">Corte</span>
+                            <span class="badge text-bg-light">Barba</span>
+                            <span class="badge text-bg-light">Tratamientos</span>
+                        </div>
+                        <p class="fw-semibold mb-0">Desde 18 €</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+                        <a href="barberia.html" class="btn btn-outline-primary flex-fill">Ver barbería</a>
+                        <a href="reserva.html" class="btn btn-primary flex-fill">Reservar</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col">
+                <article class="card h-100">
+                    <div class="ratio ratio-16x9">
+                        <img src="img/image.png" class="card-img-top object-fit-cover" alt="Sala de Don Bigote">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h3 class="card-title h5 mb-0">Don Bigote</h3>
+                            <span class="fw-semibold text-nowrap"><i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4,4</span>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Elda, Pl. de la Constitución 2</p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge text-bg-light">Corte</span>
+                            <span class="badge text-bg-light">Barba</span>
+                        </div>
+                        <p class="fw-semibold mb-0">Desde 9 €</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+                        <a href="barberia.html" class="btn btn-outline-primary flex-fill">Ver barbería</a>
+                        <a href="reserva.html" class="btn btn-primary flex-fill">Reservar</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col">
+                <article class="card h-100">
+                    <div class="ratio ratio-16x9">
+                        <img src="img/image.png" class="card-img-top object-fit-cover opacity-50" alt="Interior del Taller del Fade">
+                    </div>
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <h3 class="card-title h5 mb-0 text-body-secondary">Taller del Fade</h3>
+                            <span class="badge text-bg-dark">No disponible</span>
+                        </div>
+                        <p class="mb-2"><i class="bi bi-geo-alt me-1" aria-hidden="true"></i>Alicante, C/ Gerona 20</p>
+                        <div class="d-flex flex-wrap gap-1 mb-3">
+                            <span class="badge text-bg-light">Fade</span>
+                            <span class="badge text-bg-light">Corte</span>
+                        </div>
+                        <p class="fw-semibold mb-0 text-body-secondary">Desde 11 €</p>
+                    </div>
+                    <div class="card-footer bg-transparent border-0 pt-0 pb-3 d-flex gap-2">
+                        <a href="barberia.html" class="btn btn-outline-primary flex-fill">Ver barbería</a>
+                        <button type="button" class="btn btn-primary flex-fill" disabled>Reservar</button>
+                    </div>
+                </article>
+            </div>
+    </div>
+
+    <!--PAGINACIÓN-->
+    <nav class="mt-5" aria-label="Paginación de barberías">
+        <ul class="pagination justify-content-center flex-wrap mb-0">
+            <li class="page-item active" aria-current="page"><a class="page-link" href="#">1</a></li>
+            <li class="page-item"><a class="page-link" href="#">2</a></li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item"><a class="page-link" href="#">4</a></li>
+        </ul>
+    </nav>
+</section>
+</main>
+
+<!--FOOTER (común a todas las páginas)-->
+<footer class="bg-dark text-light pt-5">
+<div class="container">
+    <div class="row gy-4 pb-4 text-center text-lg-start">
+    <div class="col-12 col-lg-4">
+        <a class="fuente-titulos fw-bold fs-5 link-light text-decoration-none d-inline-flex align-items-center gap-2 mb-3" href="index.html">
+        <i class="bi bi-scissors fs-4" aria-hidden="true"></i>
+        <span>YouBarber</span>
+        </a>
+        <p class="mb-0">Reserva cita en tu barbería favorita sin llamadas ni esperas. Elige servicio, día y hora en pocos pasos.</p>
+    </div>
+    <div class="col-12 col-lg-4">
+        <h2 class="h5 mb-3">Navegación</h2>
+        <ul class="list-unstyled row row-cols-2 g-2 mb-0">
+        <li class="col"><a class="link-light text-decoration-none" href="index.html">Inicio</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="index.html#descubre">Descubre</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="tusReservas.html">Tus reservas</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="#">Conócenos</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="#">Iniciar sesión</a></li>
+        </ul>
+    </div>
+    <div class="col-12 col-lg-4">
+        <h2 class="h5 mb-3">Síguenos</h2>
+        <div class="redes d-flex justify-content-center justify-content-lg-start gap-2">
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+        </div>
+    </div>
+    </div>
+    <div class="border-top border-light border-opacity-25 py-3 small text-center text-light text-opacity-75">
+        <span>© 2026 YouBarber. Todos los derechos reservados.</span>
+    </div>
+</div>
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

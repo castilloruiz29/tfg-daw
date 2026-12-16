@@ -1,0 +1,304 @@
+/*FUENTES*/
+@font-face { font-family: "Fraunces"; font-weight: 700; font-style: normal; font-display: swap;
+    src: url("../fonts/fraunces-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-weight: 400; font-style: normal; font-display: swap;
+    src: url("../fonts/manrope-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-weight: 600; font-style: normal; font-display: swap;
+    src: url("../fonts/manrope-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-weight: 700; font-style: normal; font-display: swap;
+    src: url("../fonts/manrope-latin-700-normal.woff2") format("woff2"); }
+
+:root {
+    --color-principal-hover: #620716;
+    --fuente-titulos: "Fraunces", Georgia, serif;
+    --bs-primary: #7D2432;
+    --bs-primary-rgb: 125, 36, 50;
+    --bs-secondary: #355E4B;
+    --bs-secondary-rgb: 53, 94, 75;
+    --bs-warning: #A98545;
+    --bs-warning-rgb: 169, 133, 69;
+    --bs-light: #D9D8D0;
+    --bs-light-rgb: 217, 216, 208;
+    --bs-dark: #171916;
+    --bs-dark-rgb: 23, 25, 22;
+    --bs-tertiary-bg: #F4F0E8;
+    --bs-tertiary-bg-rgb: 244, 240, 232;
+    --bs-border-color: #D9D8D0;
+    --bs-body-color: #171916;
+    --bs-body-color-rgb: 23, 25, 22;
+    --bs-body-font-family: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --bs-link-color: #7D2432;
+    --bs-link-color-rgb: 125, 36, 50;
+    --bs-link-hover-color: #620716;
+    --bs-link-hover-color-rgb: 98, 7, 22;
+}
+
+
+/*TIPOGRAFÍA*/
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.fuente-titulos {
+    font-family: var(--fuente-titulos);
+    font-weight: 700;
+}
+
+
+/*BOTONES*/
+.btn {
+    --bs-btn-font-weight: 600;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: var(--color-principal-hover);
+    --bs-btn-hover-border-color: var(--color-principal-hover);
+    --bs-btn-active-bg: var(--color-principal-hover);
+    --bs-btn-active-border-color: var(--color-principal-hover);
+    --bs-btn-disabled-bg: var(--bs-primary);
+    --bs-btn-disabled-border-color: var(--bs-primary);
+    --bs-btn-focus-shadow-rgb: 125, 36, 50;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--bs-primary);
+    --bs-btn-border-color: var(--bs-primary);
+    --bs-btn-hover-bg: var(--bs-primary);
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-active-bg: var(--bs-primary);
+    --bs-btn-active-border-color: var(--bs-primary);
+    --bs-btn-disabled-color: var(--bs-primary);
+    --bs-btn-disabled-border-color: var(--bs-primary);
+    --bs-btn-focus-shadow-rgb: 125, 36, 50;
+}
+
+
+/*FORMULARIOS (foco y de casillas marcadas)*/
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--bs-primary);
+    box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+}
+
+.form-check-input:checked {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+}
+
+
+/* PAGINACIÓN */
+.pagination {
+    --bs-pagination-hover-color: var(--bs-tertiary-bg);
+    --bs-pagination-hover-bg: var(--color-principal-hover);
+    --bs-pagination-hover-border-color: var(--color-principal-hover);
+    --bs-pagination-active-bg: var(--bs-primary);
+    --bs-pagination-active-border-color: var(--bs-primary);
+    --bs-pagination-focus-box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.25);
+}
+
+
+/* CARRUSEL*/
+.carousel-principal .carousel-item {
+    height: 28rem;
+}
+
+
+/*Hovers menú, footer y redes*/
+.navbar[data-bs-theme="dark"] {
+    --bs-navbar-hover-color: var(--bs-warning);
+    --bs-navbar-active-color: #fff;
+    --bs-navbar-brand-hover-color: var(--bs-warning);
+}
+
+.navbar .nav-link.active {
+    box-shadow: inset 0 -2px 0 var(--bs-warning);
+}
+
+
+@media (max-width: 991.98px) {
+    .navbar .nav-link.active {
+        box-shadow: inset 3px 0 0 var(--bs-warning);
+        padding-left: 0.75rem;
+    }
+}
+
+footer a.link-light:hover,
+footer a.link-light:focus {
+    color: var(--bs-warning) !important;
+}
+
+footer .redes a:hover,
+footer .redes a:focus {
+    background-color: var(--bs-warning);
+    border-color: var(--bs-warning) !important;
+    color: var(--bs-dark) !important;
+}
+
+.carousel-indicators [data-bs-target] {
+    background-color: var(--bs-warning);
+}
+
+
+/* CALENDARIO DE RESERVAS
+   Cada estado es una clase CSS que añade JavaScript. Además del color, cada día lleva texto visible. */
+.calendario {
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 0.15rem;
+}
+
+@media (min-width: 576px) {
+    .calendario { border-spacing: 0.25rem; }
+}
+
+.calendario-titulo {
+    font-family: var(--fuente-titulos);
+    font-size: 1.25rem;
+    text-align: center;
+    padding: 0.25rem 0 0.5rem;
+}
+
+.calendario .dia-semana {
+    text-align: center;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #4a4d47;
+    padding-bottom: 0.25rem;
+}
+
+.calendario td {
+    padding: 0;
+}
+
+.dia,
+.fuera-mes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 3.6rem;
+    border-radius: 0.5rem;
+    border: 1px solid transparent;
+}
+
+.fuera-mes {
+    color: #767973;
+    font-size: 0.85rem;
+}
+
+.dia {
+    font: inherit;
+    color: var(--bs-dark);
+    cursor: default;
+}
+
+.dia-num {
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.dia-info {
+    font-size: 0.56rem;
+    font-weight: 700;
+    line-height: 1.1;
+    text-align: center;
+}
+
+@media (min-width: 576px) {
+    .dia,
+    .fuera-mes { min-height: 4.4rem; }
+    .dia-info { font-size: 0.72rem; }
+}
+
+.dia:focus-visible {
+    outline: 3px solid var(--bs-dark);
+    outline-offset: 2px;
+}
+
+/*Estados*/
+.estado-disponible {                     /* verde claro */
+    background-color: #a2f7c4;
+    border-color: var(--bs-secondary);
+    cursor: pointer;
+}
+.estado-disponible .dia-info { color: var(--bs-secondary); }
+
+.estado-pocas {                          /* naranja claro */
+    background-color: #f3cfa6;;
+    border-color: #d9822b;
+    cursor: pointer;
+}
+.estado-pocas .dia-info { color: #7a3f00; }
+
+.estado-completo {                       /* rojo claro */
+    background-color: #ffb8be;
+    border-color: #d98a93;
+}
+.estado-completo .dia-info { color: #842029; }
+
+.estado-nodisponible {                   /* gris: pasado, festivo y cerrado */
+    background-color: var(--bs-tertiary-bg);
+    color: #5b5e58;
+}
+.estado-nodisponible .dia-info { color: #5b5e58; }
+
+/*Hoy*/
+.dia.dia-hoy {
+    border-width: 3px;
+    border-color: var(--bs-primary);
+}
+
+/*Seleccionado*/
+.dia.dia-seleccionado {
+    background-color: var(--bs-secondary);
+    border-color: var(--bs-secondary);
+    color: #fff;
+}
+
+.dia.dia-seleccionado .dia-info { color: #fff; }
+
+/*Hover*/
+.dia.estado-disponible.dia-resaltado { background-color: #7be6a6 }
+.dia.estado-pocas.dia-resaltado { background-color: #f9c88f; }
+
+/*Mensaje de aviso*/
+.aviso-calendario {
+    margin-top: 1rem;
+    padding: 0.6rem 0.9rem;
+    font-size: 0.9rem;
+    background-color: var(--bs-tertiary-bg);
+    border-left: 4px solid var(--bs-primary);
+    border-radius: 0.25rem;
+}
+.aviso-calendario:empty { display: none; }
+
+/*Leyenda*/
+.leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin: 1rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.85rem;
+}
+.leyenda li { display: flex; align-items: center; gap: 0.4rem; }
+.leyenda-muestra {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 4.2rem;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid transparent;
+    border-radius: 0.35rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+.leyenda-muestra.estado-disponible { color: var(--bs-secondary); }
+.leyenda-muestra.estado-pocas { color: #7a3f00; }
+.leyenda-muestra.estado-completo { color: #842029; }
+.leyenda-muestra.estado-nodisponible { color: #5b5e58; }
+.leyenda-muestra.muestra-seleccionado { background-color: var(--bs-secondary); color: #fff; }

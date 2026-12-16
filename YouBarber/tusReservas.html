@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouBarber · Tus reservas</title>
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+<!--NAV (común a todas las páginas)-->
+<header>
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark" aria-label="Navegación principal">
+    <div class="container">
+    <a class="navbar-brand fuente-titulos fw-bold d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-scissors fs-4" aria-hidden="true"></i>
+        <span>YouBarber</span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+            aria-expanded="false" aria-label="Abrir menú">
+        <i class="bi bi-list fs-2 text-white" aria-hidden="true"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav fw-semibold ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#descubre">Descubre</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="tusReservas.html">Tus reservas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Conócenos</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-outline-light" href="#">
+            <i class="bi bi-person me-1" aria-hidden="true"></i>Iniciar sesión
+            </a>
+        </li>
+        </ul>
+    </div>
+    </div>
+</nav>
+</header>
+
+<main class="flex-grow-1">
+    <div class="container py-5">
+        <!--BREDACRUMB-->
+        <nav aria-label="breadcrumb" class="mb-4">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="index.html">Inicio</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">
+                    Tus reservas
+                </li>
+            </ol>
+        </nav>
+        <!-- TÍTULO -->
+        <div class="mb-4">
+            <h1>Tus reservas</h1>
+        </div>
+
+        <!--TARJETAS DE RESERVA-->
+        <div class="card mb-3">
+            <div class="card-body p-4">
+                <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-md-between gap-3 gap-md-4">
+                    <!--DATOS-->
+                    <div class="flex-fill">
+                        <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                            <h2 class="h4 mb-0">La Navaja Dorada</h2>
+                            <span class="badge rounded-pill text-bg-warning">Pendiente</span>
+                        </div>
+                        <div class="row row-cols-1 row-cols-md-2 g-2">
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-calendar3 text-primary fs-5" aria-hidden="true"></i>
+                            <span><strong>Fecha:</strong> 18 de diciembre de 2026</span>
+                        </div>
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-scissors text-primary fs-5" aria-hidden="true"></i>
+                            <span><strong>Servicio:</strong> Corte de pelo</span>
+                        </div>
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-clock text-primary fs-5" aria-hidden="true"></i>
+                            <span><strong>Hora:</strong> 10:30</span>
+                        </div>
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-tag text-primary fs-5" aria-hidden="true"></i>
+                            <span><strong>Precio:</strong> 15 €</span>
+                        </div>
+                        </div>
+                    </div>
+                    <!--BOTONES-->
+                    <div class="d-flex flex-row flex-md-column gap-2 flex-shrink-0">
+                        <a href="reserva.html" class="btn btn-primary flex-fill">
+                            <i class="bi bi-pencil me-1" aria-hidden="true"></i>
+                            Editar
+                        </a>
+                        <button type="button" class="btn btn-outline-primary flex-fill">
+                            <i class="bi bi-trash me-1" aria-hidden="true"></i>
+                            Eliminar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card bg-body-tertiary">
+            <div class="card-body p-4">
+                <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-md-between gap-3 gap-md-4">
+                    <!--DATOS-->
+                    <div class="flex-fill">
+                        <div class="d-flex align-items-center gap-2 mb-3 flex-wrap">
+                            <h2 class="h4 mb-0 text-body-secondary">Barbería El Clásico</h2>
+                            <span class="badge rounded-pill text-bg-secondary">
+                                <i class="bi bi-check-circle-fill me-1" aria-hidden="true"></i>
+                                Finalizada
+                            </span>
+                        </div>
+                        <div class="row row-cols-1 row-cols-md-2 g-2 text-body-secondary">
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-calendar3 text-secondary fs-5" aria-hidden="true"></i>
+                            <span><strong>Fecha:</strong> 5 de diciembre de 2026</span>
+                        </div>
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-scissors text-secondary fs-5" aria-hidden="true"></i>
+                            <span><strong>Servicio:</strong> Corte y arreglo de barba</span>
+                        </div>
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-clock text-secondary fs-5" aria-hidden="true"></i>
+                            <span><strong>Hora:</strong> 17:00</span>
+                        </div>
+                        <div class="col d-flex align-items-center gap-2">
+                            <i class="bi bi-tag text-secondary fs-5" aria-hidden="true"></i>
+                            <span><strong>Precio:</strong> 22 €</span>
+                        </div>
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-row flex-md-column align-items-center justify-content-start justify-content-md-center gap-2 pt-2 pt-md-0 px-md-3 text-secondary small fw-semibold">
+                        <i class="bi bi-check2-circle fs-3" aria-hidden="true"></i>
+                        <span>Cita realizada</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<!--FOOTER (común a todas las páginas)-->
+<footer class="bg-dark text-light pt-5">
+<div class="container">
+    <div class="row gy-4 pb-4 text-center text-lg-start">
+    <div class="col-12 col-lg-4">
+        <a class="fuente-titulos fw-bold fs-5 link-light text-decoration-none d-inline-flex align-items-center gap-2 mb-3" href="index.html">
+        <i class="bi bi-scissors fs-4" aria-hidden="true"></i>
+        <span>YouBarber</span>
+        </a>
+        <p class="mb-0">Reserva cita en tu barbería favorita sin llamadas ni esperas. Elige servicio, día y hora en pocos pasos.</p>
+    </div>
+    <div class="col-12 col-lg-4">
+        <h2 class="h5 mb-3">Navegación</h2>
+        <ul class="list-unstyled row row-cols-2 g-2 mb-0">
+        <li class="col"><a class="link-light text-decoration-none" href="index.html">Inicio</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="index.html#descubre">Descubre</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="tusReservas.html">Tus reservas</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="#">Conócenos</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="#">Iniciar sesión</a></li>
+        </ul>
+    </div>
+    <div class="col-12 col-lg-4">
+        <h2 class="h5 mb-3">Síguenos</h2>
+        <div class="redes d-flex justify-content-center justify-content-lg-start gap-2">
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+        </div>
+    </div>
+    </div>
+    <div class="border-top border-light border-opacity-25 py-3 small text-center text-light text-opacity-75">
+        <span>© 2026 YouBarber. Todos los derechos reservados.</span>
+    </div>
+</div>
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

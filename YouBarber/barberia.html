@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>YouBarber · La Navaja Dorada</title>
+
+    <link href="bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link href="bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+<!--NAV (común a todas las páginas)-->
+<header>
+<nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark" aria-label="Navegación principal">
+    <div class="container">
+    <a class="navbar-brand fuente-titulos fw-bold d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-scissors fs-4" aria-hidden="true"></i>
+        <span>YouBarber</span>
+    </a>
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+            aria-expanded="false" aria-label="Abrir menú">
+        <i class="bi bi-list fs-2 text-white" aria-hidden="true"></i>
+    </button>
+    <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav fw-semibold ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#descubre">Descubre</a></li>
+        <li class="nav-item"><a class="nav-link" href="tusReservas.html">Tus reservas</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Conócenos</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a class="btn btn-outline-light" href="#">
+            <i class="bi bi-person me-1" aria-hidden="true"></i>Iniciar sesión
+            </a>
+        </li>
+        </ul>
+    </div>
+    </div>
+</nav>
+</header>
+
+<!--CONTENIDO DE LA PÁGINA-->
+<main class="flex-grow-1">
+    <section class="container py-4">
+
+        <!--BREADCRUMB-->
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html">Inicio</a></li>
+                <li class="breadcrumb-item"><a href="index.html#descubre">Descubre barberías</a></li>
+                <li class="breadcrumb-item active" aria-current="page">La Navaja Dorada</li>
+            </ol>
+        </nav>
+
+        <!--PERFIL DE LA BARBERÍA-->
+        <div class="row g-4 align-items-start">
+
+            <!--GALERÍA DE IMÁGENES Y SERVICIOS-->
+            <div class="col-12 col-lg-7">
+
+                <div id="carruselBarberia" class="carousel slide" data-bs-ride="carousel">
+
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carruselBarberia" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Imagen 1"></button>
+                        <button type="button" data-bs-target="#carruselBarberia" data-bs-slide-to="1"
+                                aria-label="Imagen 2"></button>
+                        <button type="button" data-bs-target="#carruselBarberia" data-bs-slide-to="2"
+                                aria-label="Imagen 3"></button>
+                    </div>
+
+                    <div class="carousel-inner rounded">
+                        <div class="carousel-item active">
+                            <img src="img/slide1.png" class="d-block w-100"
+                                 alt="La Navaja Dorada">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/slide2.png" class="d-block w-100"
+                                 alt="Sillones de barbero de La Navaja Dorada">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="img/slide3.png" class="d-block w-100"
+                                 alt="Zona de trabajo de La Navaja Dorada">
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button"
+                            data-bs-target="#carruselBarberia" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+
+                    <button class="carousel-control-next" type="button"
+                            data-bs-target="#carruselBarberia" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+
+                <!--SERVICIOS-->
+                <div class="mt-4" role="group" aria-label="Servicios de la barbería">
+                    <div class="d-flex flex-wrap gap-2">
+                        <span class="badge text-bg-light fs-6 fw-semibold py-2 px-3">Corte</span>
+                        <span class="badge text-bg-light fs-6 fw-semibold py-2 px-3">Barba</span>
+                        <span class="badge text-bg-light fs-6 fw-semibold py-2 px-3">Afeitado clásico</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!--INFORMACIÓN DE LA BARBERÍA-->
+            <div class="col-12 col-lg-5">
+                <div class="card">
+                    <div class="card-body p-4">
+
+                        <span class="badge text-bg-light mb-2">Barbería</span>
+
+                        <h1 class="mb-2">La Navaja Dorada</h1>
+
+                        <div class="d-flex align-items-center gap-2 mb-3">
+                            <span class="fw-semibold text-nowrap">
+                                <i class="bi bi-star-fill text-warning" aria-hidden="true"></i> 4,8
+                            </span>
+                            <span class="text-body-secondary">(126 valoraciones)</span>
+                        </div>
+
+                        <p class="mb-4">
+                            En La Navaja Dorada combinamos la tradición de la barbería clásica
+                            con las últimas tendencias. Un espacio pensado para cuidar cada
+                            detalle y ofrecerte una experiencia personalizada.
+                        </p>
+
+                        <div class="border-top pt-3">
+                            <div class="d-flex align-items-start gap-3 mb-3">
+                                <i class="bi bi-geo-alt fs-5 text-primary" aria-hidden="true"></i>
+                                <span>
+                                    <strong class="d-block">Dirección</strong>
+                                    C/ Colón 12, Valencia
+                                </span>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-3 mb-3">
+                                <i class="bi bi-currency-euro fs-5 text-primary" aria-hidden="true"></i>
+                                <span>
+                                    <strong class="d-block">Precio estimado</strong>
+                                    Desde 12 €
+                                </span>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-3 mb-3">
+                                <i class="bi bi-clock fs-5 text-primary" aria-hidden="true"></i>
+                                <span>
+                                    <strong class="d-block">Horario</strong>
+                                    Lunes a sábado · 10:00 - 20:00
+                                </span>
+                            </div>
+
+                            <div class="d-flex align-items-start gap-3">
+                                <i class="bi bi-telephone fs-5 text-primary" aria-hidden="true"></i>
+                                <span>
+                                    <strong class="d-block">Teléfono</strong>
+                                    600 123 456
+                                </span>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!--BOTÓN DE RESERVA-->
+                <div class="text-end mt-3">
+                    <a href="reserva.html" class="btn btn-primary btn-lg">
+                        <i class="bi bi-calendar-check me-1" aria-hidden="true"></i>
+                        Reservar cita
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+</main>
+
+<!--FOOTER (común a todas las páginas)-->
+<footer class="bg-dark text-light pt-5">
+<div class="container">
+    <div class="row gy-4 pb-4 text-center text-lg-start">
+    <div class="col-12 col-lg-4">
+        <a class="fuente-titulos fw-bold fs-5 link-light text-decoration-none d-inline-flex align-items-center gap-2 mb-3" href="index.html">
+        <i class="bi bi-scissors fs-4" aria-hidden="true"></i>
+        <span>YouBarber</span>
+        </a>
+        <p class="mb-0">Reserva cita en tu barbería favorita sin llamadas ni esperas. Elige servicio, día y hora en pocos pasos.</p>
+    </div>
+    <div class="col-12 col-lg-4">
+        <h2 class="h5 mb-3">Navegación</h2>
+        <ul class="list-unstyled row row-cols-2 g-2 mb-0">
+        <li class="col"><a class="link-light text-decoration-none" href="index.html">Inicio</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="index.html#descubre">Descubre</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="tusReservas.html">Tus reservas</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="#">Conócenos</a></li>
+        <li class="col"><a class="link-light text-decoration-none" href="#">Iniciar sesión</a></li>
+        </ul>
+    </div>
+    <div class="col-12 col-lg-4">
+        <h2 class="h5 mb-3">Síguenos</h2>
+        <div class="redes d-flex justify-content-center justify-content-lg-start gap-2">
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+        <a href="#" class="d-inline-flex lh-1 p-2 border border-secondary rounded-circle link-light fs-5" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+        </div>
+    </div>
+    </div>
+    <div class="border-top border-light border-opacity-25 py-3 small text-center text-light text-opacity-75">
+        <span>© 2026 YouBarber. Todos los derechos reservados.</span>
+    </div>
+</div>
+</footer>
+
+<script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
